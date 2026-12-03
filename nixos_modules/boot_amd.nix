@@ -25,7 +25,9 @@ in
       kernelPackages = pkgs.linuxPackages_latest;
       kernelParams = [
         "video=1920x1080"
+
         "transparent_hugepage=always"
+        "nvme.poll_queues=4" # Allocates 4 dedicated NVMe hardware poll queues for IORING_SETUP_IOPOLL
       ];
       initrd = {
         availableKernelModules = [
