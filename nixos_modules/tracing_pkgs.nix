@@ -14,7 +14,7 @@ in
 
   config = mkIf config.${module}.enable {
     programs.bcc.enable = true;
-    programs.sysdig.enable = !pkgs.stdenv.isAarch64;
+    # programs.sysdig.enable = !pkgs.stdenv.isAarch64; # broken on kernel 7.3
 
     # allow perf as user
     boot.kernel.sysctl."kernel.perf_event_paranoid" = -1;
