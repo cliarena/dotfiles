@@ -5,9 +5,9 @@
   ...
 }:
 let
-  # module = "_oci_postiz";
-  # description = "Postiz Social Media Manager";
-  # inherit (lib) mkEnableOption mkIf;
+  module = "_oci_postiz";
+  description = "Postiz Social Media Manager";
+  inherit (lib) mkEnableOption mkIf;
   #
   # host_addr = "10.10.2.1";
   #
