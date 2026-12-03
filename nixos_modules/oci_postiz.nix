@@ -5,38 +5,38 @@
   ...
 }:
 let
-  module = "_oci_postiz";
-  description = "Postiz Social Media Manager";
-  inherit (lib) mkEnableOption mkIf;
-
-  host_addr = "10.10.2.1";
-
-  secret = "huly";
-
-  cr_username = "huly";
-  cr_secret = "huly";
-  cr_db = "huly";
-  cr_db_url = "postgres://${cr_username}:${cr_secret}@0.0.0.0:5432/${cr_db}";
-
-  # s3_addr = "s3|http://${host_addr}:${ports.s3_api}?accessKey=${garage.default_access_key}&secretKey=${garage.default_secret_key}&rootBucket=huly&useSSL=false";
-  #INFO: garage needes region to be garage otherwise its error marlformed header
-  s3_addr = "s3|http://${host_addr}:${ports.s3_api}?region=garage&rootBucket=huly&accessKey=${garage.default_access_key}&secretKey=${garage.default_secret_key}";
-  ports = {
-    front = "7070";
-    pulse = "8099";
-    account = "3000";
-    s3_api_admin = "3903";
-    s3_api = "3900";
-    s3_rpc = "3901";
-    s3_web = "3902";
-    collaborator = "3078";
-    transactor = "3333";
-    elasticsearch = "9200";
-    fulltext = "4700";
-    stats = "4900";
-    rekoni = "4004";
-    queue = "9092";
-  };
+  # module = "_oci_postiz";
+  # description = "Postiz Social Media Manager";
+  # inherit (lib) mkEnableOption mkIf;
+  #
+  # host_addr = "10.10.2.1";
+  #
+  # secret = "huly";
+  #
+  # cr_username = "huly";
+  # cr_secret = "huly";
+  # cr_db = "huly";
+  # cr_db_url = "postgres://${cr_username}:${cr_secret}@0.0.0.0:5432/${cr_db}";
+  #
+  # # s3_addr = "s3|http://${host_addr}:${ports.s3_api}?accessKey=${garage.default_access_key}&secretKey=${garage.default_secret_key}&rootBucket=huly&useSSL=false";
+  # #INFO: garage needes region to be garage otherwise its error marlformed header
+  # s3_addr = "s3|http://${host_addr}:${ports.s3_api}?region=garage&rootBucket=huly&accessKey=${garage.default_access_key}&secretKey=${garage.default_secret_key}";
+  # ports = {
+  #   front = "7070";
+  #   pulse = "8099";
+  #   account = "3000";
+  #   s3_api_admin = "3903";
+  #   s3_api = "3900";
+  #   s3_rpc = "3901";
+  #   s3_web = "3902";
+  #   collaborator = "3078";
+  #   transactor = "3333";
+  #   elasticsearch = "9200";
+  #   fulltext = "4700";
+  #   stats = "4900";
+  #   rekoni = "4004";
+  #   queue = "9092";
+  # };
 
 in
 {
