@@ -83,8 +83,6 @@ in
 
     (import ./disko.nix { }) # doesn't support btrfs swapfile
 
-    ../../modules/boot/amd.nix
-    # ../../modules/hardware/amd.nix
     ../../modules/netwoking/router.nix
   ]
   ++ lib.fileset.toList ../../profiles
@@ -102,6 +100,7 @@ in
   # };
 
   _amd_hw.enable = true;
+  _boot_amd.enable = true;
 
   profiles.host.enable = true;
   profiles.common.enable = true;
